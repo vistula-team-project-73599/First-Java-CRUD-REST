@@ -19,11 +19,11 @@ public class CrudWithVaadinApplication {
     @Bean
     public CommandLineRunner loadData(CustomerRepository repository) {
         return (args) -> {
-            repository.save(new Customer("Jack", "Stone"));
-            repository.save(new Customer("Chloe", "O'Brian"));
-            repository.save(new Customer("Kim", "Bauer"));
-            repository.save(new Customer("David", "Palmer"));
-            repository.save(new Customer("Victoria", "Macpepple"));
+            repository.save(new Customer("Jack", "Stone", "jack.stone@example.com"));
+            repository.save(new Customer("Chloe", "O'Brian", "chloe.obrian@example.com"));
+            repository.save(new Customer("Kim", "Bauer", "kim.bauer@example.com"));
+            repository.save(new Customer("David", "Palmer", "david.palmer@example.com"));
+            repository.save(new Customer("Victoria", "Macpepple", "victoria.macpepple@example.com"));
 
             log.info("Customers found with findAll():");
             for (Customer customer : repository.findAll()) {

@@ -1,0 +1,53 @@
+### Example requests - open this file in IntelliJ IDEA and click the green arrow next to a request.
+### Start the application first (./mvnw spring-boot:run). The 5 demo customers get IDs 1-5.
+
+### 1. Get all customers (200)
+GET http://localhost:8080/api/customers
+
+### 2. Get one customer (200)
+GET http://localhost:8080/api/customers/1
+
+### 3. Filter customers by name (200) - matches first OR last name, case-insensitive
+GET http://localhost:8080/api/customers?name=kim
+
+### 4. Create a customer (201 Created)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "John",
+  "lastName": "Smith",
+  "email": "john.smith@example.com"
+}
+
+### 5. Update a customer (200)
+PUT http://localhost:8080/api/customers/1
+Content-Type: application/json
+
+{
+  "firstName": "Jack",
+  "lastName": "Stone-Updated",
+  "email": "jack.updated@example.com"
+}
+
+### 6. Delete a customer (204 No Content)
+DELETE http://localhost:8080/api/customers/2
+
+### 7. Error: customer does not exist (404 Not Found)
+GET http://localhost:8080/api/customers/999
+
+### 8. Error: invalid body (400 Bad Request)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "",
+  "lastName": "Smith",
+  "email": "not-an-email"
+}
+
+### 9. Application information (200)
+GET http://localhost:8080/api/info
+
+### 10. Statistics - added by my partner through a Pull Request (200)
+GET http://localhost:8080/api/customers/statistics
