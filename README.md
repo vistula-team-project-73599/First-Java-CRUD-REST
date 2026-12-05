@@ -137,5 +137,5 @@ Screenshots from the original assignment are in `doc/original-crud-screenshots/`
 
 ## Team collaboration (Pull Requests)
 
-- Pull Request my partner (74169) created in this repository, adding `GET /api/customers/statistics`: PASTE-LINK-HERE
+- Pull Request my partner (74169) created in this repository, adding `GET /api/customers/statistics` (merged): https://github.com/vistula-team-project-73599/First-Java-CRUD-REST/pull/1
 - Pull Request I created in my partner's repository: PASTE-LINK-HERE
